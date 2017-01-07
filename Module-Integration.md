@@ -1,4 +1,5 @@
 The complete project contains the following modules:
+
 1. User management and authentication
 2. Trial balance (fast record entry, part of accountant's module)
 3. Profit and loss report
