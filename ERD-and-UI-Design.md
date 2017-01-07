@@ -1,0 +1,1 @@
+![](https://github.com/LucieSteiner/WebAppDev-DirectorSecretaryModule/blob/master/doc/ERD.jpg)
