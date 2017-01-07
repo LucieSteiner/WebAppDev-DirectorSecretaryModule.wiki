@@ -1,1 +1,1 @@
-![](../doc/Use Case Diagram.PNG)
+![](https://github.com/LucieSteiner/WebAppDev-DirectorSecretaryModule/blob/master/doc/Use%20Case%20Diagram.PNG)
