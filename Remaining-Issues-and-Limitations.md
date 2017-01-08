@@ -1,1 +1,4 @@
-..
+* Currently, it is not possible to make changes to the trial balance, but the jsGrid that is used would allow to easily modify it, and it only lacks a confirm button that would make a put request.
+* The messages page only allows to retrieve messages received, but the sending function has not been implemented yet.
+* The reports page should allow to view and download reports, however, this part has not been implemented yet, because the structure of the reports is not known.
+* The dashboard is not showing any content in the overview: the messages part should show the last received messages, the reports part should show he last report, the accounts part could show total number of accounts finished/audited and the trial balance should show total credit and debit.
