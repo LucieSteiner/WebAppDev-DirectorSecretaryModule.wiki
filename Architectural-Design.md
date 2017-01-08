@@ -3,6 +3,6 @@ The web application was built using the Laravel framework, a modern PHP framewor
 ![](https://github.com/LucieSteiner/WebAppDev-DirectorSecretaryModule/blob/master/doc/architecture.JPG)
 
 When interacting with a Laravel application, a browser sends a request from the user, which is received by a web server and passed on to the Laravel routing engine. The Laravel router receives the request and redirects to the appropriate controller class method based on the routing URL pattern.
-	For director and secretary module the user can view report, view trial balance, see account’s information and view communication message which each other. The controller will handle user request using suitable controller whether using Controller, PasswordController, HomeController, AuthController or WelcomeController.
+	For director and secretary module the user can view report, view trial balance, see account’s information and view communication message which each other. The controller will handle user request using suitable controller whether using Controller, AccountsController, ReportsController, TrialBalanceController MessagesController or HomeController.
 	Controller will interact with data model to retrieve data. After invoking the model, the controller then renders the final view and returns the complete web page to the user’s browser.
 
